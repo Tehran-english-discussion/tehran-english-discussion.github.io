@@ -32,7 +32,8 @@
 ## Online and in Persian
 - [Online table](https://tehran-english-discussion.github.io/online/): free English discussion on Google Meet, every Monday, 8–10 p.m. Tehran time, up to 12 people, member moderators; past topics and their questions.
 - [Luck](https://tehran-english-discussion.github.io/online/luck/): hard work or a lucky break? Chance, destiny and making our own luck; online call with Amir, Monday 30 Nov 2026, 8–10 p.m. Tehran time.
-- [معرفی به فارسی](https://tehran-english-discussion.github.io/fa/): the club introduced in Persian (باشگاه گفتگوی انگلیسی تهران، دورهمی رایگان گفتگوی آزاد به انگلیسی).
+- [معرفی به فارسی](https://tehran-english-discussion.github.io/fa/): the club introduced in Persian (باشگاه گفتگوی انگلیسی تهران، دورهمی رایگان گفتگوی آزاد به انگلیسی), with a calendar, the clubs and a Persian FAQ.
+- [آنلاین](https://tehran-english-discussion.github.io/fa/online/), [باشگاه کتاب](https://tehran-english-discussion.github.io/fa/book-club/), [باشگاه مناظره](https://tehran-english-discussion.github.io/fa/debate/): Persian pages for the online table, the book club and the debate club.
 
 ## Special nights (Fridays, 4–8 p.m., at the café)
 - Yalda: Friday 18 Dec 2026 (27 Azar 1405)
