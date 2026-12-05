@@ -254,6 +254,66 @@ footer.site .logo { width: 60px; color: var(--fg); }
 
 [hidden] { display: none !important; }
 .locked .chip-b { opacity: .45; }
+
+/* Friday gallery */
+.rooms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); }
+@media (max-width: 760px) { .rooms { grid-template-columns: minmax(0, 1fr); } }
+.room { position: relative; border-radius: 22px; padding: clamp(16px, 2.6vw, 28px); display: grid; gap: 16px; align-content: start; color: #F7EEDD;
+  background: radial-gradient(ellipse 70% 55% at 50% 0%, rgba(255, 220, 150, .22), transparent 70%), linear-gradient(180deg, #8E3523, #6E2718);
+  box-shadow: 0 1px 2px rgba(42, 28, 18, .2), 0 30px 50px -34px rgba(42, 28, 18, .9); }
+.room.pair { grid-column: 1 / -1; }
+.room-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-family: var(--ui); }
+.room-top .no { font-family: var(--hand); font-weight: 700; font-size: 1.7rem; line-height: 1; color: #FFC700; }
+.room-top .st { font-size: .72rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #E9C9A8; }
+.room.open .room-top .st { color: #BFE0A8; }
+.hang { display: grid; gap: clamp(12px, 2.4vw, 28px); align-items: end; justify-items: center; }
+.pair .hang { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gf { margin: 0; width: 100%; max-width: 520px; display: grid; gap: 10px; justify-items: center; }
+.gf .easel { width: 100%; padding: clamp(8px, 1.6vw, 14px); }
+.gcanvas { position: relative; overflow: hidden; border-radius: 2px; background: #1B0F08; aspect-ratio: 4 / 5; transition: aspect-ratio .6s; }
+.gcanvas img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity .9s .25s; }
+.room.open .gcanvas img { opacity: 1; }
+.room.open .gcanvas { cursor: zoom-in; }
+.gveil { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; transform-origin: 50% 0;
+  background: repeating-linear-gradient(97deg, rgba(120,90,50,0) 0 22px, rgba(120,90,50,.13) 26px, rgba(255,255,255,.18) 34px, rgba(120,90,50,0) 40px), linear-gradient(180deg, #F3E7D0, #DCC9A6);
+  transition: transform .9s cubic-bezier(.6,0,.3,1), opacity .5s .4s; }
+.gveil span { font-family: var(--hand); font-weight: 700; font-size: clamp(3rem, 9vw, 5rem); color: #A63F2A; opacity: .7; }
+.room.open .gveil { transform: translateY(-104%); opacity: 0; pointer-events: none; }
+.gf .plaque { margin: 0; }
+.gf .plaque b { display: block; font-family: var(--display); font-style: italic; font-size: 1rem; }
+.lock { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
+.lock input { flex: 1 1 160px; max-width: 260px; font: 600 1rem var(--ui); letter-spacing: .06em; padding: 11px 16px; border-radius: 999px; border: 0; background: #FFF8EA; color: #2A1C12; box-shadow: inset 0 0 0 2px rgba(184, 137, 46, .5); }
+.lock input:focus { outline: none; box-shadow: inset 0 0 0 2px #FFC700, 0 0 0 4px rgba(255, 199, 0, .3); }
+.lock .btn { background: #FFC700; color: #2A1C12; }
+.lock .msg { flex-basis: 100%; text-align: center; font-family: var(--ui); font-size: .88rem; min-height: 1.3em; color: #F3D9BE; }
+.room.open .lock { display: none; }
+.lock.shake { animation: shake .4s; }
+@keyframes shake { 20%, 60% { transform: translateX(-7px); } 40%, 80% { transform: translateX(7px); } }
+.room .note-p { text-align: center; font-family: var(--hand); font-size: 1.5rem; line-height: 1.1; color: #FFE6A6; }
+.g-foot { margin-top: 18px; font-family: var(--ui); font-size: .9rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .gveil, .gcanvas img, .gcanvas { transition: none; } .lock.shake { animation: none; } }
+
+/* Lightbox */
+.lb { border: 0; padding: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: #120C08; color: #F7EEDD; }
+.lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.lb::backdrop { background: #120C08; }
+.lb-bar, .lb-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px clamp(10px, 2vw, 20px); font-family: var(--ui); }
+.lb-no { font-family: var(--hand); font-weight: 700; font-size: 1.6rem; color: #FFC700; }
+.lb-tools { display: flex; gap: 8px; }
+.lb-b { width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer; background: rgba(247, 238, 221, .12); color: #F7EEDD; font-size: 1.15rem; }
+.lb-b:hover { background: rgba(247, 238, 221, .22); }
+.lb-b[disabled] { opacity: .25; cursor: default; }
+.lb-cap { text-align: center; font-size: .95rem; line-height: 1.35; color: #E9DCC4; }
+.lb-cap i { font-family: var(--display); font-size: 1.05rem; color: #FFF3D0; }
+.lb-stage { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: clamp(6px, 1.5vw, 20px); padding: 0 clamp(6px, 1.5vw, 20px); min-height: 0; }
+.pane { position: relative; overflow: auto; min-height: 0; margin: 0; display: block; cursor: zoom-in; overscroll-behavior: contain; }
+.pane img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.pane.z { cursor: zoom-out; }
+.pane.z img { max-width: none; max-height: none; width: 250%; height: auto; }
+.pane figcaption { display: none; }
+.lb-stage.two .pane figcaption { display: block; position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); font: 600 .75rem var(--ui); letter-spacing: .08em; background: rgba(18, 12, 8, .75); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.lb-stage.two .pane.z figcaption { display: none; }
+@media (max-width: 600px) { .lb-stage.two .pane figcaption { display: none; } .lb-stage { padding: 0 4px; gap: 4px; } }
 </style>
 <!-- seo -->
 <link rel="canonical" href="https://tehran-english-discussion.github.io/reading-paintings/">
@@ -272,6 +332,7 @@ footer.site .logo { width: 60px; color: var(--fg); }
   <div class="wrap">
     <a class="brand" href="../"><span class="chip"><span class="logo" role="img" aria-label="TED logo"></span></span><span class="name">Tehran English<br>Discussion</span></a>
     <nav aria-label="On this page">
+      <a href="#gallery">Gallery</a>
       <a href="#look" class="opt-sm">Ten seconds</a>
       <a href="#slow" class="opt">Look slowly</a>
       <a href="#questions">Questions</a>
@@ -393,8 +454,8 @@ footer.site .logo { width: 60px; color: var(--fg); }
         <div class="ticket"><span><b>Friday, 20 Azar</b> (11 Dec)</span><span>4 to 6 p.m.</span><span>Free</span></div>
         <div><div class="modr"><span class="mono" aria-hidden="true">A</span><span><small>Your moderator</small><b>Afarin</b></span></div></div>
         <div class="cta">
-          <a class="btn" href="#look">Train your eye <span aria-hidden="true">↓</span></a>
-          <a class="btn ghost" href="#questions">The three questions</a>
+          <a class="btn" href="#gallery">Open the gallery <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" href="#look">Train your eye</a>
         </div>
       </div>
       <div class="hero-art">
@@ -496,6 +557,30 @@ footer.site .logo { width: 60px; color: var(--fg); }
     </div>
   </section>
 
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="head"><span class="label">Friday’s gallery</span><h2>Eight paintings, <em>seven passwords</em></h2><p>Every frame is locked. At the table, Afarin will say a password for one frame at a time. Type it under that frame and the cloth comes off. Tap a painting to see it full screen and zoom in.</p></div>
+      <div class="rooms" id="rooms"></div>
+      <p class="g-foot">Passwords aren’t case-sensitive, and a Persian keyboard works too. Once a frame is open, it stays open on your phone.</p>
+    </div>
+  </section>
+
+  <dialog class="lb" id="lb" aria-label="Painting, full screen">
+    <div class="lb-bar">
+      <span class="lb-no" id="lb-no"></span>
+      <span class="lb-tools">
+        <button type="button" class="lb-b" id="lb-fs" aria-label="Full screen">⛶</button>
+        <button type="button" class="lb-b" id="lb-x" aria-label="Close">✕</button>
+      </span>
+    </div>
+    <div class="lb-stage" id="lb-stage"></div>
+    <div class="lb-foot">
+      <button type="button" class="lb-b" id="lb-prev" aria-label="Previous painting">←</button>
+      <p class="lb-cap" id="lb-cap"></p>
+      <button type="button" class="lb-b" id="lb-next" aria-label="Next painting">→</button>
+    </div>
+  </dialog>
+
   <section class="sec" id="look">
     <div class="wrap">
       <div class="head"><span class="label">Warm-up · ten seconds</span><h2>How much do you <em>really</em> see?</h2><p>On Friday you get one first look at each painting. Practise here with a painting of our own: ten seconds, then the cloth comes down. Then tick what you saw. (Don’t scroll further first. No cheating.)</p></div>
@@ -582,6 +667,7 @@ footer.site .logo { width: 60px; color: var(--fg); }
   </div>
 </footer>
 
+<script>const GALLERY = {"iter":200000,"rooms":[{"n":1,"pair":false,"salt":"df8d40c0d5472bc7ae65a742341b9947","iv":"560ec0c9dcb22283ee1b157e","ct":"b6a38ea3e1986793536cf043b712b8d0ff32d7fc78254edd494bad8eb020791a2972e81171ecf437ef25e0594912d0dad19c0e9b9184b13ae7da98f008064e5c1fd01e2ec708b86ea7c318008d2defdec20f502e6a7af1646db1df06ea2b1e58e5ff8ab8fa3d4dd03c2a7bf108465ddceb1926c5a0541e1e06ebc389bddb2186c4d36eeec2f39d3a89e8fc8be51caaa5d9a740bc9ba959a89136d2956ae28560242185e7594c20625ac1102256ad772f5454d7dd9d9951d406a8c8"},{"n":2,"pair":false,"salt":"f41a373c91ae858c8b55b80395650af6","iv":"d5564f3b105bae9beb134745","ct":"b2532871235495ff5fded2e16379026451276cf35ca845c271aad7dfb1ddc1057971d3e9edd2c6434bee2b890560e3694b3b74e915d9b79390363d25368b15e0fd619765634f589544d968e7372e60f9cf882f7f64f38fb71cc148194dd7026d07533e0e5b9f693b61382921d5d251f9f07ec77e21cd695d32cf41185cd46282e27ee971d73237c5c971bd491be63269879d597d7a09686b86fe98bbaa5b3efea6022e41cbf4cbebcc707d61556af0032ba6409318d019ff13a69c45a19a740a18b614"},{"n":3,"pair":false,"salt":"2075a819743c3d348b23e6d6dfe4706c","iv":"33f61dad63d67bc6d7803b91","ct":"e7e75fe4acffc63908ffe95d1db36a3058cf6f498e55bc72c9ee2651707768bb0888bb63f32a099e27c2aece32ae7923d40c73811b0c0ea54293042f5d4db637eaab7bd5f6c9ccd71fbb9b654ca7f884b8435dd574b74464af5c60c0c133737291459e7e968b4d5e961625d31b6949d0a4d738b1aee472ce66ad997ca680824c704b38be92d310d69c4aea96735c7243b3507e0e818d67b411c5d6c759c7ed131e565db85febc6dd06371a7aa0224ec1ffc6eeee42d0659feb00"},{"n":4,"pair":false,"salt":"c606273b834c1500f7d455628bc8655d","iv":"e58c0e55b1f45d44ced4e384","ct":"c01026827da245d49616925467ca78b61a7c66c0e5418888cee23f4b368897f400fabc4470b2d41e416f548c16cae0d4b95df630dcbe07688ffddc75e0f56aa7a5163a52306980519b1a67956642c858ed28a2ec9d14023d7283a0a11cf5d92b6b28a8ad1b3fb4fe4abb6d66fc7d642ba2d8c58076f3662481d021ddf04651c525a6b5eaafdf923846fd842b8986f993a2e1670ac3a99645458550c7e9cbc0c0cd6fad4d3c5e76baa534a7b81d2edeb619f709a7e85b1710aa1bc4"},{"n":5,"pair":true,"salt":"4ade01380ee60a14144679f2e7903357","iv":"1617d57f10a1330b4a6cd5f5","ct":"27f3d604b4114bbfac665c16a038a84727c33b41913fde2692d6a5585462b4b98af55f91cf9d1fc60a78201db997e7bb6bb2cf6450925f4a5e8b07a14e32e1fe5d15d209d8c56d1af8ea7d5bffaf888e3a0824a182dec9abc389112f08831458e50dc4ed33b14d71d7053b0bfb81586eac3bf95edc573b6a5020df766f583fa74a134a2982b92bd0c11e04f284552ab1e50a1df01b929140c9e39a673dc5e54f243ce48067886d2cbd7eb2157acf205ad01e49b41e56960ffbc146010604df2383a2f6ea49b8b5d1782c8225fc7aa8b95520502ba223f3cfaacbf4fc58358b832d8c0d48475d80df675ca29692d50438544c143c8545644037b97a3509c347ef198749a0c20e45b3536315926dd913b90133d3248bb1f886434145fb2ad71b2bc6f7391bbe8a6c985d4c4e741a8dc1a36f4288ff3f0111a8099b26394d08d50134a584a3e51647aedaf4975f0ced5624d9c08774452e46f499d70bd355dbe038369758ad134cd7853cb7df26eea818bfd05defeebc06e8252920c7eb7344c9aa9e33aff6ed9055ba30aa2beccc8a"},{"n":6,"pair":false,"salt":"73abd100887a07bab1ad532881f0d3bc","iv":"cfebeeca100c7d08c949f184","ct":"2cbfebe62ad5724207d6e52e97e6296e5f3a8b41d2bfb702995b83e9b818358419d44f257d306e01f56701c0d399cb4df243596b21ce89fe74498f99a6ba4a962e4f8a0ce4db0416fcba96cf391288f8c05c67be28e17d41933fc78e4cef77cb353bbe67b79cd4a4832ac6ca35f92c530bb9c595e9748f30b27243c7867696faeaab1b338104a93bb3e72e750f993af13c8296befe9962526a7fd3f2de055d1512e96cf3b3a03ff289353d7facb68ca0d936"},{"n":7,"pair":false,"salt":"10d33c13c2a7ebc13a9094c9851ea0ed","iv":"ff76aca3a4e060abe6d6c014","ct":"f4030e6f0f85cab3b1ce1b8f1fe740355901061854621a0d51fccda16487ef72c706b657299783ac68cc319fc12884a8f99aa4d83376943e72c0d824431411e83b9bac477cb36137151d7ce85bede2181cbebc8b9fbb644350187b0ea864c1b32422c77b4c972bebadb9484d914551cc8dcccd636fa3b524a09f147dbf7973c6305bc761a3b88eaf4fe1a5d23ed542e8478f03d7940ce7822babaa9d8b5f46797f15974be92a86e33e"}]};</script>
 <script>
 (function () {
   const $ = s => document.querySelector(s);
@@ -793,6 +879,143 @@ footer.site .logo { width: 60px; color: var(--fg); }
     $("#t-dots").querySelectorAll("i").forEach((d, i) => d.classList.toggle("on", i < n));
   }
   tally();
+})();
+</script>
+<script>
+(function () {
+  const G = GALLERY, rooms = document.getElementById("rooms");
+  if (!rooms) return;
+  const hex = h => new Uint8Array(h.match(/../g).map(b => parseInt(b, 16)));
+  const FA = { "ض":"q","ص":"w","ث":"e","ق":"r","ف":"t","غ":"y","ع":"u","ه":"i","خ":"o","ح":"p","ج":"[","چ":"]","ش":"a","س":"s","ی":"d","ي":"d","ب":"f","ل":"g","ا":"h","ت":"j","ن":"k","م":"l","ک":";","ك":";","گ":"'","ظ":"z","ط":"x","ز":"c","ر":"v","ذ":"b","د":"n","پ":"m","و":",","ئ":"m","ؤ":"," };
+  const norm = s => s.normalize("NFKC").toLowerCase().replace(/\s+/g, "");
+  const tries = s => { const a = norm(s), b = [...a].map(c => FA[c] || c).join(""); return a === b ? [a] : [b, a]; };
+  const KEY = "rp-gallery-keys";
+  const saved = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })();
+  const bins = new Map();   // file -> Promise<ArrayBuffer>
+  const open = [];          // {n, works:[{title,artist,year,url}]}
+  const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  async function derive(pw, r) {
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt: hex(r.salt), iterations: G.iter, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+  }
+  async function tryOpen(pw, r) {
+    const key = await derive(pw, r);
+    const meta = await crypto.subtle.decrypt({ name: "AES-GCM", iv: hex(r.iv) }, key, hex(r.ct));
+    return { key, meta: JSON.parse(new TextDecoder().decode(meta)) };
+  }
+  function fetchBin(file, onProg) {
+    if (!bins.has(file)) bins.set(file, (async () => {
+      const res = await fetch("v/" + file);
+      if (!res.ok) throw new Error(res.status);
+      const total = +res.headers.get("content-length") || 0;
+      if (!res.body || !total) return res.arrayBuffer();
+      const rd = res.body.getReader(), parts = []; let got = 0;
+      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; onProg && onProg(got / total); }
+      const buf = new Uint8Array(got); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
+      return buf.buffer;
+    })());
+    return bins.get(file);
+  }
+  let prefetching = false;
+  function prefetchRest() {   // after the first unveil, quietly download the other (still locked) frames
+    if (prefetching) return; prefetching = true;
+    const all = []; document.querySelectorAll(".room").forEach(el => (el._files || []).forEach(f => all.push(f)));
+    (async () => { for (const f of all) { try { await fetchBin(f); } catch (e) { bins.delete(f); } } })();
+  }
+
+  G.rooms.forEach(r => {
+    const el = document.createElement("article");
+    el.className = "room" + (r.pair ? " pair" : "");
+    el.id = "room-" + r.n;
+    const frames = (r.pair ? [0, 1] : [0]).map(() => `<figure class="gf"><div class="easel"><div class="gcanvas"><img alt=""><div class="gveil"><span>?</span></div></div></div><figcaption class="plaque" hidden></figcaption></figure>`).join("");
+    el.innerHTML = `<div class="room-top"><span class="no">No. ${r.n}${r.pair ? " · a pair" : ""}</span><span class="st">Covered</span></div>
+      <div class="hang">${frames}</div><p class="note-p" hidden></p>
+      <form class="lock" autocomplete="off"><input type="text" name="pw" placeholder="Password for No. ${r.n}" aria-label="Password for painting ${r.n}" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go"><button class="btn" type="submit">Unveil</button><p class="msg" aria-live="polite"></p></form>`;
+    rooms.appendChild(el);
+    const form = el.querySelector("form"), msg = el.querySelector(".msg"), btn = form.querySelector("button");
+
+    async function unlock(pw, quiet) {
+      let got = null;
+      for (const t of tries(pw)) { try { got = await tryOpen(t, r); saved[r.n] = t; break; } catch (e) {} }
+      if (!got) return false;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      const works = got.meta.works;
+      el._files = works.map(w => w.src);
+      const figs = el.querySelectorAll(".gf");
+      const pct = new Array(works.length).fill(0);
+      const show = () => { if (!quiet) msg.textContent = "Unveiling… " + Math.round(pct.reduce((a, b) => a + b, 0) / works.length * 100) + "%"; };
+      show();
+      const urls = await Promise.all(works.map(async (w, i) => {
+        const buf = await fetchBin(w.src, p => { pct[i] = p; show(); });
+        const data = new Uint8Array(buf);
+        const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: data.slice(0, 12) }, got.key, data.slice(12));
+        return URL.createObjectURL(new Blob([plain], { type: "image/jpeg" }));
+      }));
+      works.forEach((w, i) => {
+        w.url = urls[i];
+        const f = figs[i], img = f.querySelector("img"), c = f.querySelector(".gcanvas"), pl = f.querySelector(".plaque");
+        c.style.aspectRatio = w.w + " / " + w.h;
+        img.src = w.url; img.alt = `${w.title} by ${w.artist}, ${w.year}`;
+        pl.innerHTML = `<b>${esc(w.title)}</b>${esc(w.artist)} · ${esc(w.year)}`; pl.hidden = false;
+        c.tabIndex = 0; c.setAttribute("role", "button"); c.setAttribute("aria-label", "Open " + w.title + " full screen");
+        const go = () => openLB(r.n);
+        c.addEventListener("click", go); c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+      });
+      if (got.meta.note) { const n = el.querySelector(".note-p"); n.textContent = got.meta.note; n.hidden = false; }
+      await Promise.all([...el.querySelectorAll("img")].filter(i => i.src).map(i => i.decode().catch(() => {})));
+      el.classList.add("open");
+      el.querySelector(".st").textContent = "Unveiled";
+      open.push({ n: r.n, works }); open.sort((a, b) => a.n - b.n);
+      prefetchRest();
+      return true;
+    }
+
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      const pw = form.pw.value;
+      if (!norm(pw)) { msg.textContent = "Type the password Afarin gives you."; return; }
+      btn.disabled = true; msg.textContent = "Checking…";
+      let ok = false;
+      try { ok = await unlock(pw); } catch (err) { msg.textContent = "The painting didn’t load. Check your internet and try again."; btn.disabled = false; return; }
+      btn.disabled = false;
+      if (!ok) {
+        msg.textContent = "Not quite. Listen for Afarin’s word for No. " + r.n + ".";
+        form.classList.remove("shake"); void form.offsetWidth; form.classList.add("shake");
+        form.pw.select();
+      }
+    });
+    if (saved[r.n]) unlock(saved[r.n], true).catch(() => {});
+  });
+
+  /* Lightbox */
+  const lb = document.getElementById("lb"), stage = document.getElementById("lb-stage");
+  let cur = 0;
+  function render() {
+    const o = open[cur];
+    document.getElementById("lb-no").textContent = "No. " + o.n;
+    stage.className = "lb-stage" + (o.works.length > 1 ? " two" : "");
+    stage.innerHTML = o.works.map(w => `<figure class="pane"><img src="${w.url}" alt="${esc(w.title)} by ${esc(w.artist)}"><figcaption>${esc(w.artist)} · ${esc(w.year)}</figcaption></figure>`).join("");
+    document.getElementById("lb-cap").innerHTML = o.works.length > 1
+      ? `<i>${esc(o.works[0].title)}</i><br>${o.works.map(w => esc(w.artist) + ", " + esc(w.year)).join(" &nbsp;vs&nbsp; ")}`
+      : `<i>${esc(o.works[0].title)}</i><br>${esc(o.works[0].artist)}, ${esc(o.works[0].year)}`;
+    document.getElementById("lb-prev").disabled = cur === 0;
+    document.getElementById("lb-next").disabled = cur === open.length - 1;
+    stage.querySelectorAll(".pane").forEach(p => p.addEventListener("click", e => {
+      const img = p.querySelector("img"), r = img.getBoundingClientRect();
+      const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+      p.classList.toggle("z");
+      if (p.classList.contains("z")) { p.scrollLeft = fx * img.offsetWidth - p.clientWidth / 2; p.scrollTop = fy * img.offsetHeight - p.clientHeight / 2; }
+    }));
+  }
+  function openLB(n) { cur = open.findIndex(o => o.n === n); render(); if (!lb.open) lb.showModal(); }
+  const step = d => { const c = cur + d; if (c >= 0 && c < open.length) { cur = c; render(); } };
+  document.getElementById("lb-prev").onclick = () => step(-1);
+  document.getElementById("lb-next").onclick = () => step(1);
+  document.getElementById("lb-x").onclick = () => lb.close();
+  document.getElementById("lb-fs").onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); else if (lb.requestFullscreen) lb.requestFullscreen().catch(() => {}); };
+  lb.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
+  lb.addEventListener("close", () => { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); const o = open[cur]; if (o) document.getElementById("room-" + o.n).scrollIntoView({ block: "nearest" }); });
 })();
 </script>
 
