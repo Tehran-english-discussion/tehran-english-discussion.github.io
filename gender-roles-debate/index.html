@@ -173,7 +173,7 @@ footer.site .logo { width: 60px; color: var(--fg); }
 
 /* The two hours */
 .clock { padding: clamp(20px, 4vw, 34px); border-radius: 22px; background: linear-gradient(135deg, #2A1C12, #1F1612); color: var(--on-dark); box-shadow: 0 30px 50px -36px #000; }
-.bar { position: relative; margin-top: 34px; display: grid; grid-template-columns: 45fr 75fr; height: 86px; border-radius: 16px; overflow: visible; }
+.bar { position: relative; margin-top: 34px; display: grid; grid-template-columns: 30fr 90fr; height: 86px; border-radius: 16px; overflow: visible; }
 .bar > div { display: grid; align-content: center; gap: 2px; padding: 0 14px; font-family: var(--ui); min-width: 0; }
 .bar .deb { background: repeating-linear-gradient(135deg, #B8892E 0 14px, #C79A3B 14px 28px); color: #1B1410; border-radius: 16px 0 0 16px; }
 .bar .free { background: #44603A; color: #F7EEDD; border-radius: 0 16px 16px 0; }
@@ -188,7 +188,7 @@ footer.site .logo { width: 60px; color: var(--fg); }
 .clock h3 { font-size: clamp(1.3rem, 3vw, 1.7rem); }
 .clock .head-row .label { color: #E2C27A; }
 .clock .under { margin-top: 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; font-size: 1rem; line-height: 1.5; color: #CDBB9C; }
-@media (max-width: 600px) { .clock .under { grid-template-columns: minmax(0, 1fr); } .bar { grid-template-columns: 45fr 75fr; height: 96px; } .bar > div { padding: 0 9px; } }
+@media (max-width: 600px) { .clock .under { grid-template-columns: minmax(0, 1fr); } .bar { grid-template-columns: 30fr 90fr; height: 96px; } .bar > div { padding: 0 9px; } }
 
 .rounds { margin-top: 26px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 @media (max-width: 760px) { .rounds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -212,6 +212,33 @@ footer.site .logo { width: 60px; color: var(--fg); }
 .clock .btn.y { background: #FFC700; color: #2A1C12; } .clock .btn.dk { background: rgba(247,238,221,.12); color: #F7EEDD; }
 .seats.res { margin-top: 10px; }
 .seats.res .seat { border-style: dotted; background: color-mix(in srgb, var(--c) 6%, transparent); }
+
+/* Debate rules */
+.rl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.rl-box { padding: 22px; border-radius: 20px; background: var(--cloth); color: var(--on-cloth, inherit); border: 1px solid var(--line); display: grid; gap: 14px; align-content: start; }
+.rl-turns, .rl-parts, .rl-card ul { list-style: none; margin: 0; padding: 0; }
+.rl-turns { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; counter-reset: t; }
+.rl-turns li { counter-increment: t; padding: 10px 12px; border-radius: 12px; display: grid; gap: 4px; align-content: start; }
+.rl-turns li::before { content: counter(t); font-weight: 800; font-size: .85rem; opacity: .7; }
+.rl-turns li.a { background: #B8892E; color: #1B1410; } .rl-turns li.o { background: #A63F2A; color: #F7EEDD; }
+.rl-turns b, .rl-parts b { font-size: .98rem; line-height: 1.25; }
+.rl-turns small, .rl-parts small { font-size: .82rem; line-height: 1.4; opacity: .85; }
+.rl-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.rl-parts li { padding: 10px 12px; display: grid; gap: 4px; align-content: start; background: color-mix(in srgb, var(--yolk) 24%, transparent); }
+.rl-parts li:first-child { border-start-start-radius: 12px; border-end-start-radius: 12px; }
+.rl-parts li:last-child { border-start-end-radius: 12px; border-end-end-radius: 12px; }
+.rl-note { margin: 0; font-size: .95rem; line-height: 1.5; color: #6B5642; }
+.rl-two { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.rl-card { padding: 22px; border-radius: 20px; }
+.rl-card.plus { background: var(--cloth); color: var(--on-cloth, inherit); border: 1px solid var(--line); border-top: 5px solid #44603A; }
+.rl-card.plus .label { color: #44603A; }
+.rl-card.strict { background: #2A1C12; color: #F7EEDD; }
+.rl-card.strict .label { color: #FFC700; }
+.rl-card ul { display: grid; gap: 12px; margin-top: 14px; }
+.rl-card li { display: grid; gap: 2px; font-size: .98rem; line-height: 1.5; }
+.rl-card li span { color: #6B5642; } .rl-card.strict li span { color: #CDBB9C; }
+@media (max-width: 860px) { .rl, .rl-two { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .rl-turns { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rl-parts { grid-template-columns: minmax(0, 1fr); } .rl-parts li { border-radius: 12px; } }
 
 /* Evidence */
 .rule-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(16px, 3vw, 28px); align-items: center; padding: clamp(22px, 4vw, 36px); border-radius: 22px; background: var(--yolk); color: var(--on-yolk); box-shadow: 0 26px 40px -30px rgba(58,36,22,.9); }
@@ -310,7 +337,7 @@ footer.site .logo { width: 60px; color: var(--fg); }
       <div>
         <div class="kicker"><span class="label">TED Debate Club · The debut</span><span class="rule"></span><span class="label">Session 85</span></div>
         <h1>Gender roles, <em>on the floor.</em></h1>
-        <p class="lede">The Debate Club opens with one motion and two teams of four. Three rounds, five minutes a speech, evidence only. Then a jury of twelve picks the winner, and the floor opens to everyone.</p>
+        <p class="lede">The Debate Club opens with one motion and two teams of four. Three rounds, 15 minutes a team, evidence only. Then a jury of twelve picks the winner, and the floor opens to everyone.</p>
         <div class="ticket"><span><b>Fri 27 Azar</b> · 18 Dec</span><span><b>4–6 p.m.</b> · Raya Café, Karim Khan</span><span>Free</span></div>
         <div class="deadline">
           <span class="dl-t" id="dlt">Speaker sign-up closes in</span>
@@ -384,13 +411,13 @@ footer.site .logo { width: 60px; color: var(--fg); }
       <div class="clock">
         <div class="head-row"><h3>One session, two parts</h3><span class="label">Fri 27 Azar · 4–6 p.m.</span></div>
         <div class="bar" id="bar">
-          <div class="deb"><b>The debate</b><small>45 minutes</small></div>
+          <div class="deb"><b>The debate</b><small>30 minutes</small></div>
           <div class="free"><b>Free discussion</b><small>everyone joins in</small></div>
           <span class="marker" id="mk"></span>
         </div>
-        <div class="ticks"><span style="left:0">4:00</span><span style="left:37.5%">4:45</span><span style="left:100%">6:00</span></div>
+        <div class="ticks"><span style="left:0">4:00</span><span style="left:25%">4:30</span><span style="left:100%">6:00</span></div>
         <div class="under">
-          <p>For the first 45 minutes, the two teams debate over three rounds and the jury decides the winner.</p>
+          <p>For the first 30 minutes, the two teams debate over three rounds, 15 minutes each, and the jury decides the winner.</p>
           <p>After that the floor is open. Everyone can join the discussion, whichever side they found more convincing.</p>
         </div>
         <div class="rounds">
@@ -399,7 +426,52 @@ footer.site .logo { width: 60px; color: var(--fg); }
           <div class="rd"><span class="label">Round 3</span><div class="pair"><span class="sp a">+ 5 min</span><span class="sp o">− 5 min</span></div></div>
           <div class="rd jury"><span class="label">The verdict</span><div class="jseats" aria-label="12 jurors"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>A jury of 12 votes for the winning team</small></div>
         </div>
-        <div class="practice"><div class="ptimer" id="ptm"><b id="ptb">5:00</b></div><div><b>Practise your five minutes</b><p>Every speech has five minutes. Time yourself before Friday.</p><div class="row-btns"><button type="button" class="btn y" id="pgo">Start 5:00</button><button type="button" class="btn dk" id="prs">Reset</button></div></div></div>
+        <div class="practice"><div class="ptimer" id="ptm"><b id="ptb">5:00</b></div><div><b>Practise your team’s five minutes</b><p>Each team has five minutes a round, shared by its two speakers. Time yourselves before Friday.</p><div class="row-btns"><button type="button" class="btn y" id="pgo">Start 5:00</button><button type="button" class="btn dk" id="prs">Reset</button></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rules">
+    <div class="wrap">
+      <div class="head">
+        <span class="label">The rules</span>
+        <h2>Thirty minutes. <em>Three rounds.</em></h2>
+        <p>Each team has 15 minutes, timed on a clock, so the debate itself takes 30 minutes. Both speakers on each team take the floor in every round.</p>
+      </div>
+      <div class="rl">
+        <div class="rl-box"><span class="label">Each round, in this order</span>
+          <ol class="rl-turns">
+            <li class="a"><b>Speaker 1</b><small>Affirmative (+). Opens the debate in round 1</small></li>
+            <li class="o"><b>Speaker 1</b><small>Opposition (−)</small></li>
+            <li class="a"><b>Speaker 2</b><small>Affirmative (+)</small></li>
+            <li class="o"><b>Speaker 2</b><small>Opposition (−)</small></li>
+          </ol>
+        </div>
+        <div class="rl-box"><span class="label">Every turn has three parts</span>
+          <ol class="rl-parts">
+            <li><b>Answer</b><small>Reply to what the other team said</small></li>
+            <li><b>Your case</b><small>Your own argument and evidence</small></li>
+            <li><b>Wrap up</b><small>Sum up, then ask the other team a question</small></li>
+          </ol>
+          <p class="rl-note">In round 3, the last part is your team’s <b>final summary</b>.</p>
+        </div>
+      </div>
+      <div class="rl-two">
+        <div class="rl-card plus"><span class="label">What earns points</span>
+          <ul>
+            <li><b>End with a question.</b><span>Finish your turn with a question for the other team, then demand the answer in the next round.</span></li>
+            <li><b>Question their sources.</b><span>Ask where a claim comes from and how reliable that source is.</span></li>
+            <li><b>Reason logically.</b><span>Show how each step of your argument follows from the last.</span></li>
+          </ul>
+        </div>
+        <div class="rl-card strict"><span class="label">Strict rules</span>
+          <ul>
+            <li><b>No talking within a team.</b><span>Team members may not speak to each other at all, and the two speakers may not communicate.</span></li>
+            <li><b>Notes on paper only.</b><span>Only researchers may write notes, and only to the speaker who isn’t speaking.</span></li>
+            <li><b>Watch the clock.</b><span>Each team’s time runs on a clock facing the team and the jury. Ignoring it costs points.</span></li>
+            <li><b>Respect is required.</b><span>The teams must treat each other with respect.</span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -520,7 +592,7 @@ footer.site .logo { width: 60px; color: var(--fg); }
 (function () {
   const TZ = "+03:30";
   const DEADLINE = Date.parse("2026-12-14T23:59:59" + TZ);
-  const START = Date.parse("2026-12-18T16:00:00" + TZ), DEBATE_END = START + 45 * 6e4, END = START + 2 * 36e5;
+  const START = Date.parse("2026-12-18T16:00:00" + TZ), DEBATE_END = START + 30 * 6e4, END = START + 2 * 36e5;
 
   /* Hero countdown: sign-up deadline, then the debate itself */
   const cnt = document.getElementById("count"), dlt = document.getElementById("dlt");

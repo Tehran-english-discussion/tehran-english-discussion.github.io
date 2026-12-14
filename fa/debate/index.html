@@ -242,6 +242,33 @@ a.ev:hover { transform: translateY(-2px); border-color: var(--wall); }
 .rules s { text-decoration-color: var(--wall); text-decoration-thickness: 2px; }
 .rules .scrawl { display: block; color: var(--wall); font-weight: 800; }
 
+/* Debate rules */
+.rl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.rl-box { padding: 22px; border-radius: 20px; background: var(--cloth); color: var(--on-cloth, inherit); border: 1px solid var(--line); display: grid; gap: 14px; align-content: start; }
+.rl-turns, .rl-parts, .rl-card ul { list-style: none; margin: 0; padding: 0; }
+.rl-turns { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; counter-reset: t; }
+.rl-turns li { counter-increment: t; padding: 10px 12px; border-radius: 12px; display: grid; gap: 4px; align-content: start; }
+.rl-turns li::before { content: counter(t); font-weight: 800; font-size: .85rem; opacity: .7; }
+:lang(fa) .rl-turns li::before { content: counter(t, persian); }
+.rl-turns li.a { background: #B8892E; color: #1B1410; } .rl-turns li.o { background: #A63F2A; color: #F7EEDD; }
+.rl-turns b, .rl-parts b { font-size: .98rem; line-height: 1.25; }
+.rl-turns small, .rl-parts small { font-size: .82rem; line-height: 1.4; opacity: .85; }
+.rl-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.rl-parts li { padding: 10px 12px; display: grid; gap: 4px; align-content: start; background: color-mix(in srgb, var(--yolk) 24%, transparent); }
+.rl-parts li:first-child { border-start-start-radius: 12px; border-end-start-radius: 12px; }
+.rl-parts li:last-child { border-start-end-radius: 12px; border-end-end-radius: 12px; }
+.rl-note { margin: 0; font-size: .95rem; line-height: 1.5; color: #6B5642; }
+.rl-two { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.rl-card { padding: 22px; border-radius: 20px; }
+.rl-card.plus { background: var(--cloth); color: var(--on-cloth, inherit); border: 1px solid var(--line); border-top: 5px solid #44603A; }
+.rl-card.plus .label { color: #44603A; }
+.rl-card.strict { background: #2A1C12; color: #F7EEDD; }
+.rl-card.strict .label { color: #FFC700; }
+.rl-card ul { display: grid; gap: 12px; margin-top: 14px; }
+.rl-card li { display: grid; gap: 2px; font-size: .98rem; line-height: 1.5; }
+.rl-card li span { color: #6B5642; } .rl-card.strict li span { color: #CDBB9C; }
+@media (max-width: 860px) { .rl, .rl-two { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .rl-turns { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rl-parts { grid-template-columns: minmax(0, 1fr); } .rl-parts li { border-radius: 12px; } }
 .manners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 640px) { .manners { grid-template-columns: minmax(0, 1fr); } }
 .manner { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; padding: 18px; border-radius: 18px; background: var(--cloth); border: 1px solid var(--line); }
@@ -295,15 +322,44 @@ a.ev:hover { transform: translateY(-2px); border-color: var(--wall); }
 
   <section class="sec" id="order">
     <div class="wrap">
-      <div class="head"><span class="label">ترتیب یک شب مناظره</span><h2>یک گزاره، دو طرف، <em>یک رأی</em></h2>
-        <p>پرنیان گزاره و قالب هر شب را از قبل در گروه اعلام می‌کند. یک شب مناظره معمولاً این‌طور پیش می‌رود:</p></div>
-      <ol class="how">
-        <li><span class="ic" aria-hidden="true">📜</span><b>گزاره</b><span>یک جمله روی میز می‌آید، مثل «<bdi dir="ltr" style="white-space:nowrap">This house believes…</bdi>». قبل از شروع، جمع یک بار رأی می‌دهد.</span></li>
-        <li><span class="ic" aria-hidden="true">⚖️</span><b>دو طرف</b><span>جمع به موافق و مخالف تقسیم می‌شود. شاید طرفی بیفتید که با آن موافق نیستید.</span></li>
-        <li><span class="ic" aria-hidden="true">🎙</span><b>سخنرانی و پاسخ</b><span>اول استدلال‌های هر طرف، بعد پاسخ به طرف مقابل. کوتاه و زمان‌دار، تا همه نوبت داشته باشند.</span></li>
-        <li><span class="ic" aria-hidden="true">🗳</span><b>رأی نهایی</b><span>دوباره رأی می‌دهیم. طرفی که نظر بیشتری را عوض کرده، برنده‌ی شب است.</span></li>
-      </ol>
-      <p class="more">قالب ممکن است هر ماه کمی فرق کند؛ قوانین هر شب در گروه اعلام می‌شود.</p>
+      <div class="head"><span class="label">قوانین مناظره</span><h2>دو تیم، سی دقیقه، <em>سه راند</em></h2>
+        <p>هر تیم دو سخنران و دو محقق دارد. هر تیم ۱۵ دقیقه وقت دارد که با ساعت گرفته می‌شود؛ یعنی خود مناظره ۳۰ دقیقه است. بعد داورها تیم برنده را انتخاب می‌کنند و بحث برای همه آزاد می‌شود.</p></div>
+      <div class="rl">
+        <div class="rl-box"><span class="label">ترتیب هر راند</span>
+          <ol class="rl-turns">
+            <li class="a"><b>سخنران اول موافق</b><small>در راند اول، شروع مناظره</small></li>
+            <li class="o"><b>سخنران اول مخالف</b></li>
+            <li class="a"><b>سخنران دوم موافق</b></li>
+            <li class="o"><b>سخنران دوم مخالف</b></li>
+          </ol>
+        </div>
+        <div class="rl-box"><span class="label">هر نوبت سه پارت دارد</span>
+          <ol class="rl-parts">
+            <li><b>پاسخ</b><small>به حرف‌های تیم مقابل</small></li>
+            <li><b>متن خودتان</b><small>استدلال و منابع خودتان</small></li>
+            <li><b>جمع‌بندی</b><small>و در آخر، یک سؤال از تیم مقابل</small></li>
+          </ol>
+          <p class="rl-note">در راند سوم، پارت آخر <b>جمع‌بندی نهایی</b> تیم است.</p>
+        </div>
+      </div>
+      <div class="rl-two">
+        <div class="rl-card plus"><span class="label">امتیاز دارد</span>
+          <ul>
+            <li><b>با سؤال تمام کنید.</b><span>پارت خودتان را با یک سؤال از تیم مقابل تمام کنید و در راندهای بعد جوابش را بخواهید.</span></li>
+            <li><b>منابع را زیر سؤال ببرید.</b><span>بپرسید حرفشان از کجا آمده و منبعشان چقدر معتبر است.</span></li>
+            <li><b>استدلال منطقی بیاورید.</b><span>نشان دهید هر قدم استدلالتان از قدم قبلی نتیجه می‌شود.</span></li>
+          </ul>
+        </div>
+        <div class="rl-card strict"><span class="label">قوانین سخت‌گیرانه</span>
+          <ul>
+            <li><b>صحبت در تیم ممنوع.</b><span>اعضای تیم به هیچ عنوان حق صحبت با هم را ندارند و دو سخنران حق ارتباط با هم را ندارند.</span></li>
+            <li><b>فقط روی کاغذ.</b><span>فقط محقق‌ها می‌توانند روی کاغذ با سخنرانی که در حال صحبت نیست ارتباط بگیرند.</span></li>
+            <li><b>حواستان به ساعت باشد.</b><span>زمان هر تیم روی ساعتی رو به خودشان و داورها گرفته می‌شود. بی‌توجهی به ساعت امتیاز منفی دارد.</span></li>
+            <li><b>احترام الزامی است.</b><span>احترام تیم‌ها به یکدیگر الزامی است.</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="more">پرنیان گزاره‌ی هر شب را از قبل در گروه اعلام می‌کند.</p>
     </div>
   </section>
 
