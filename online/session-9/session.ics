@@ -3,10 +3,12 @@ VERSION:2.0
 PRODID:-//TED//Tehran English Discussion//EN
 BEGIN:VEVENT
 UID:ted-online-1797870600000@tehran-english-discussion.github.io
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261219T170637Z
+SEQUENCE:1
 DTSTART:20261221T163000Z
 DTEND:20261221T180000Z
-SUMMARY:TED · Online Session 9 with Negar
+SUMMARY:TED · Where Does Logic Work\, and Where Does It Fail?
+DESCRIPTION:Online Session 9 moderated by Negar.
 LOCATION:Google Meet
 URL:https://tehran-english-discussion.github.io/online/session-9/
 END:VEVENT
