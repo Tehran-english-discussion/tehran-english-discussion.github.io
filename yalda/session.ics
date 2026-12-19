@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TED//Tehran English Discussion//EN
+BEGIN:VEVENT
+UID:yalda-2026@tehran-english-discussion.github.io
+DTSTAMP:20261219T120000Z
+DTSTART:20261225T123000Z
+DTEND:20261225T143000Z
+SUMMARY:TED · Yalda Special with Breeze
+LOCATION:Raya Cafe\, 20 Khosrow Alley\, Karim Khan St\, Tehran
+URL:https://tehran-english-discussion.github.io/yalda/
+END:VEVENT
+END:VCALENDAR

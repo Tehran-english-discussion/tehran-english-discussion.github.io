@@ -37,12 +37,13 @@
 - [The Debate Club](https://tehran-english-discussion.github.io/debate/): on the last Friday of every Persian month, a session is a debate (one motion, two sides), moderated by Parnian. First debate: Friday 18 Dec 2026 (27 Azar 1405), 4–6 p.m. Free, in person, central Tehran.
 
 ## Online and in Persian
-- [Online table](https://tehran-english-discussion.github.io/online/): free English discussion on Google Meet, every Monday, 8–10 p.m. Tehran time, up to 12 people, member moderators; past topics and their questions.
+- [Online table](https://tehran-english-discussion.github.io/online/): free English discussion on Google Meet, every Monday at 8 p.m. Tehran time, up to 12 people, member moderators; past topics and their questions.
+- [Online Session 9](https://tehran-english-discussion.github.io/online/session-9/): Monday 21 Dec 2026 (30 Azar), 8–9:30 p.m. Tehran time with Negar on Google Meet.
 - [Luck](https://tehran-english-discussion.github.io/online/luck/): hard work or a lucky break? Chance, destiny and making our own luck; online call with Amir, Monday 30 Nov 2026, 8–10 p.m. Tehran time.
 - [معرفی به فارسی](https://tehran-english-discussion.github.io/fa/): the club introduced in Persian (باشگاه گفتگوی انگلیسی تهران، دورهمی رایگان گفتگوی آزاد به انگلیسی), with a calendar, the clubs and a Persian FAQ.
 - [آنلاین](https://tehran-english-discussion.github.io/fa/online/), [باشگاه کتاب](https://tehran-english-discussion.github.io/fa/book-club/), [باشگاه مناظره](https://tehran-english-discussion.github.io/fa/debate/): Persian pages for the online table, the book club and the debate club.
 
 ## Special nights (Fridays, 4–8 p.m., at the café)
-- Yalda: Friday 18 Dec 2026 (27 Azar 1405)
-- Christmas: Friday 25 Dec 2026 (4 Dey 1405)
+- [Yalda Special](https://tehran-english-discussion.github.io/yalda/): Friday 25 Dec 2026 (4 Dey 1405), 4–6 p.m., Session 86 with Breeze
+- [Christmas Special](https://tehran-english-discussion.github.io/christmas/): Friday 25 Dec 2026 (4 Dey 1405), 6–8 p.m., Session 62 with Bahar
 - Nowruz: probably the first Friday of the new year (around 5–6 Farvardin 1406, late March 2027); the date is decided in the group

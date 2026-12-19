@@ -1,0 +1,40 @@
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-normal-latin-48a70ea0.woff2)}
+@font-face{font-family:Instrument;src:url(/fonts/instrument-sans-normal-latin-f587e727.woff2)}
+@font-face{font-family:Vazir;src:url(/fonts/vazirmatn-normal-arabic-f0d5b444.woff2)}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(92%,980px);background:#faf1df;color:#31281f;font:17px/1.5 Instrument,sans-serif}
+.yalda{--ink:#832535;--accent:#f8bc74}
+.christmas{--ink:#124c41;--accent:#ffcf77}
+.online{--ink:#25315a;--accent:#ffcf77}
+nav,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav,footer{padding:26px 0;font-size:15px}
+a{color:inherit;text-underline-offset:4px;font-weight:650}
+nav a:first-child{font:650 21px Fraunces,serif;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;padding:5%;background:var(--ink);color:#fff3dd;border-radius:26px 26px 0 0}
+svg{width:30%;flex:none}
+h1,h2,p{margin:0}
+h1,h2{font-family:Fraunces,serif;line-height:1.04}
+h1{font-size:clamp(44px,7vw,80px);letter-spacing:-.045em;margin:16px 0}
+header p:first-child,dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.11em}
+header p:first-child{color:var(--accent)}
+header p:last-child{font-size:21px}
+section{padding:4% 5%;border:1px solid #d5c6ac;border-top:none;background:#fffaf0;border-radius:0 0 26px 26px}
+dl{margin:0 0 24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+dt{color:var(--ink)}
+dd{margin:5px 0 0;font:600 clamp(21px,3vw,30px)/1.2 Fraunces,serif}
+small{display:block;font:16px/1.6 Instrument,sans-serif;margin-top:5px}
+article{border-top:1px dashed #c7b599;padding:24px 0}
+h2{font-size:26px;margin-bottom:10px}
+[lang=fa]{font-family:Vazir,sans-serif;text-align:left;margin-bottom:8px}
+.actions{justify-content:start;gap:24px}
+.button{background:var(--ink);color:#fffaf0;padding:13px 22px;text-decoration:none;border-radius:30px}
+a:hover{text-decoration:underline}
+@media(max-width:650px){
+ header{flex-direction:column-reverse;text-align:center;padding:24px 10px}
+ svg{width:140px}
+ section{padding:24px 6%}
+ dl{grid-template-columns:1fr;gap:16px}
+ nav,footer{gap:10px;padding:18px 0}
+ nav a:first-child{font-size:17px}
+ .actions{gap:14px}
+}
