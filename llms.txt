@@ -39,7 +39,16 @@
 ## Online and in Persian
 - [Online table](https://tehran-english-discussion.github.io/online/): free English discussion on Google Meet, every Monday at 8 p.m. Tehran time, up to 12 people, member moderators; past topics and their questions.
 - [Online Session 9 · Where Does Logic Work, and Where Does It Fail?](https://tehran-english-discussion.github.io/online/session-9/): Monday 21 Dec 2026 (30 Azar), 8–9:30 p.m. Tehran time with Negar on Google Meet.
+- [Are We Honest with Ourselves?](https://tehran-english-discussion.github.io/online/are-we-honest-with-ourselves/): Monday 7 Dec 2026 with Pouria. When do we lie to ourselves? Five stories about broken promises, blind spots and the excuses we make.
 - [Luck](https://tehran-english-discussion.github.io/online/luck/): hard work or a lucky break? Chance, destiny and making our own luck; online call with Amir, Monday 30 Nov 2026, 8–10 p.m. Tehran time.
+- [Egoism and Altruism](https://tehran-english-discussion.github.io/online/egoism-and-altruism/): Monday 23 Nov 2026 with Navid. Why do we help each other? Family, strangers, charity, and whether doing good is secretly selfish.
+- [Red Flags We Choose to Ignore](https://tehran-english-discussion.github.io/online/red-flags-we-choose-to-ignore/): Monday 9 Nov 2026 with Negar. In the beginning of friendships and relationships: what we saw, and why we looked away.
+- [Lost Friendships and Relationships](https://tehran-english-discussion.github.io/online/lost-friendships-and-relationships/): Monday 2 Nov 2026 with Bahar. The friendships we thought would last forever, and what they left behind.
+- [From Junior to Senior](https://tehran-english-discussion.github.io/online/from-junior-to-senior/): Monday 26 Oct 2026 with Navid. Being new at something: the mistakes, the expectations and the fastest way up.
+- [Do You Avoid People You Disagree With?](https://tehran-english-discussion.github.io/online/do-you-avoid-people-you-disagree-with/): Monday 19 Oct 2026 with Fatemeh. Echo chambers, evidence, and how to disagree without turning a conversation into a competition.
+- [How Do You Choose What Deserves Your Attention?](https://tehran-english-discussion.github.io/online/how-do-you-choose-what-deserves-your-attention/): Monday 12 Oct 2026 with Negar. Books, audiobooks, adaptations and the long-form stories that changed us.
+- [Should We Slow Down?](https://tehran-english-discussion.github.io/online/should-we-slow-down/): Monday 5 Oct 2026 with Navid. Hurry, boredom and the strange discomfort of having nothing to do.
+- [The Other Side of Change](https://tehran-english-discussion.github.io/online/the-other-side-of-change/): Monday 28 Sep 2026 with Bahar. When a career, a relationship or a carefully planned future falls apart: do you fight to get the old life back, or find an outcome you never planned?
 - [معرفی به فارسی](https://tehran-english-discussion.github.io/fa/): the club introduced in Persian (باشگاه گفتگوی انگلیسی تهران، دورهمی رایگان گفتگوی آزاد به انگلیسی), with a calendar, the clubs and a Persian FAQ.
 - [آنلاین](https://tehran-english-discussion.github.io/fa/online/), [باشگاه کتاب](https://tehran-english-discussion.github.io/fa/book-club/), [باشگاه مناظره](https://tehran-english-discussion.github.io/fa/debate/): Persian pages for the online table, the book club and the debate club.
 
