@@ -29,8 +29,7 @@
 .wl-row b small { display: block; font-family: var(--ui); font-weight: 500; font-size: .78rem; color: #A63F2A; }
 .wl-row .go { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--wall); color: var(--on-dark); font-family: var(--ui); transition: transform .25s; }
 @media (hover: hover) { .wl-row:hover .go { transform: translateX(3px); } .wl-row:hover b { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--wall) 50%, transparent); text-underline-offset: 3px; } }
-.upcoming h2 { margin: 24px 0 0; font: 700 1.55rem/1.2 var(--display); color: var(--wall); }
-.upcoming .workshop-link, .upcoming .wl-friday { margin-top: 10px; }
+.wl-friday + .workshop-link { margin-top: 10px; }
 .wl-past { margin-top: 10px; max-width: 460px; border-radius: 14px; border: 1.5px dashed color-mix(in srgb, var(--wall) 25%, var(--line)); }
 .wl-past summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 10px; padding: 11px 16px; font-family: var(--ui); font-size: .9rem; font-weight: 600; }
 .wl-past summary::-webkit-details-marker { display: none; }
@@ -836,16 +835,6 @@ footer.site nav a { color: var(--muted); text-decoration: none; }
       <div>
         <div class="kicker"><span class="rule" aria-hidden="true"></span><span class="label">A free English discussion club · Tehran</span></div>
         <h1>Every Friday, <em>one long table.</em></h1>
-        <div class="upcoming" role="region" aria-labelledby="upcoming-title">
-          <h2 id="upcoming-title">Upcoming sessions</h2>
-        <a class="workshop-link" id="monday-nine" href="online/session-9/"><span class="wl-t"><span class="label">Monday · 30 Azar · 21 Dec · Google Meet</span><b>Online Session 9 <em>Negar · 8–9:30 p.m. Tehran</em></b></span><span class="go" aria-hidden="true">→</span></a>
-        <a class="workshop-link" id="regular-monday" style="display:none" href="online/"><span class="wl-t"><span class="label">Every Monday · 8–10 p.m. · Google Meet</span><b>The online table <em>A free discussion, from anywhere</em></b></span><span class="go" aria-hidden="true">→</span></a>
-        <div class="wl-friday">
-          <span class="label">Friday · 4 Dey · 25 Dec · Raya Cafe</span>
-          <a class="wl-row" href="yalda/" data-end="2026-12-25T18:00:00+03:30" data-when="4 Dey · Breeze" data-title="Yalda Special"><span class="tm">4–6 p.m.</span><b>🍉 Yalda Special<small>Session 86 · Breeze 🦕</small></b><span class="go" aria-hidden="true">→</span></a>
-          <a class="wl-row" href="christmas/" data-end="2026-12-25T20:00:00+03:30" data-when="4 Dey · Bahar" data-title="Christmas Special"><span class="tm">6–8 p.m.</span><b>🎄 Christmas Special<small>Session 62 · Bahar 🌱</small></b><span class="go" aria-hidden="true">→</span></a>
-        </div>
-        </div>
         <p class="lede"><strong>Deep, successful people sharing the lessons life has taught them.</strong> TED is a free English club in Tehran: once a week we sit under the same chandelier for free discussion in fluent English, trading what we’ve learned the hard way and the happy way.</p>
         <div class="ticket" aria-live="polite">
           <div class="cal"><div><small id="next-mon">Dec</small><b id="next-day">25</b></div></div>
@@ -859,6 +848,13 @@ footer.site nav a { color: var(--muted); text-decoration: none; }
         <p class="last" id="last-s"></p>
         <div class="hero-cta"><a class="cta" href="#join">Join us →</a><span>Great English and ideas to share? Send us a voice intro</span></div>
         <p class="where">Free discussion · Fridays, 4–8 p.m., and online every Monday · Café Raya House, Karim Khan, Tehran · members only, <a href="#join">join first</a></p>
+        <div class="wl-friday">
+          <span class="label">Friday · 4 Dey · 25 Dec · Raya Cafe</span>
+          <a class="wl-row" href="yalda/" data-end="2026-12-25T18:00:00+03:30" data-when="4 Dey · Breeze" data-title="Yalda Special"><span class="tm">4–6 p.m.</span><b>🍉 Yalda Special<small>Session 86 · Breeze 🦕</small></b><span class="go" aria-hidden="true">→</span></a>
+          <a class="wl-row" href="christmas/" data-end="2026-12-25T20:00:00+03:30" data-when="4 Dey · Bahar" data-title="Christmas Special"><span class="tm">6–8 p.m.</span><b>🎄 Christmas Special<small>Session 62 · Bahar 🌱</small></b><span class="go" aria-hidden="true">→</span></a>
+        </div>
+        <a class="workshop-link" id="monday-nine" href="online/session-9/"><span class="wl-t"><span class="label">Monday · 30 Azar · 21 Dec · Google Meet</span><b>Online Session 9 <em>Negar · 8–9:30 p.m. Tehran</em></b></span><span class="go" aria-hidden="true">→</span></a>
+        <a class="workshop-link" id="regular-monday" style="display:none" href="online/"><span class="wl-t"><span class="label">Every Monday · 8–10 p.m. · Google Meet</span><b>The online table <em>A free discussion, from anywhere</em></b></span><span class="go" aria-hidden="true">→</span></a>
         <details class="wl-past"><summary>Earlier session pages <span class="n">12</span></summary><ul><li><a href="gender-roles-debate/"><small>27 Azar · Parnian</small><span>Gender roles, on the floor (debate)</span></a></li><li><a href="reading-paintings/"><small>20 Azar · Afarin</small><span>Reading paintings</span></a></li><li><a href="mafia/"><small>20 Azar · Fatemeh</small><span>Mafia Game Night</span></a></li><li><a href="faster-lives/"><small>13 Azar · Fateme ✨</small><span>More speed, less happiness</span></a></li><li><a href="new-meanings/"><small>13 Azar · Abbas</small><span>New era, new meanings</span></a></li><li><a href="wholesome/"><small>6 Azar · Maede</small><span>Wholesome, or just sweet?</span></a></li><li><a href="commit-or-quit/"><small>6 Azar · Pouria</small><span>Commit or Quit?</span></a></li><li><a href="beauty/"><small>29 Aban · Sareh</small><span>Who decided that this is beautiful?</span></a></li><li><a href="golden-whisk/"><small>29 Aban · Bahar</small><span>The Golden Whisk</span></a></li><li><a href="criminology/"><small>22 Aban · Parnian</small><span>Criminology, part 2</span></a></li><li><a href="whats-the-catch/"><small>22 Aban · Navid</small><span>What’s the catch?</span></a></li><li><a href="plan-next-year/"><small>Workshop · Pouria</small><span>How to plan next year in times of war</span></a></li></ul></details><script>
 if (Date.now() >= Date.parse("2026-12-21T21:30:00+03:30")) {
   document.getElementById("monday-nine").remove();
