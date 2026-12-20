@@ -3,6 +3,7 @@
 @font-face{font-family:Vazir;src:url(/fonts/vazirmatn-normal-arabic-f0d5b444.woff2)}
 *{box-sizing:border-box}
 main,footer{margin:0 auto;width:min(92%,980px)}
+.yalda main,.christmas main{margin-top:clamp(20px,4vw,40px)}
 body{margin:0;background:#faf1df;color:#31281f;font:17px/1.5 Instrument,sans-serif}
 .yalda{--ink:#832535;--accent:#f8bc74}
 .christmas{--ink:#124c41;--accent:#ffcf77}
