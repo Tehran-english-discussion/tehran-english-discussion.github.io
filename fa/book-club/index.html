@@ -255,17 +255,24 @@ a.ev:hover { transform: translateY(-2px); border-color: var(--wall); }
 .crumbs { font-size: .88rem; color: var(--muted); margin-bottom: 8px; }
 .crumbs a { color: var(--muted); }
 </style>
+<link rel="stylesheet" href="/club-header.css">
+<script defer src="/club-header.js"></script>
 </head>
 <body>
-<header class="top">
+<header id="club-header" class="club-nav">
   <div class="wrap">
-    <a class="brand" href="/fa/"><span class="chip"><span class="logo" role="img" aria-label="لوگوی TED"></span></span><span>باشگاه گفتگوی<br>انگلیسی تهران</span></a>
+    <a class="brand" href="/fa/"><span class="chip"><span class="logo" role="img" aria-label="لوگوی TED"></span></span><span class="name">باشگاه گفتگوی<br>انگلیسی تهران</span></a>
+    <a class="mobile-join" href="/fa/#join">عضویت ↖</a>
     <nav aria-label="بخش‌ها">
-      <a href="/fa/">صفحه‌ی اصلی</a>
+      <a href="/fa/">خانه</a>
+      <a href="/fa/#fridays">جمعه‌ها</a>
+      <a href="/sessions/">آرشیو</a>
       <a href="/fa/online/">آنلاین</a>
-      <a href="/fa/book-club/">کتاب</a>
+      <a aria-current="page" href="/fa/book-club/">کتاب</a>
       <a href="/fa/debate/">مناظره</a>
-      <a class="lang" href="/book-club/" lang="en" hreflang="en" dir="ltr">English</a>
+      <a href="/blog/">وبلاگ</a>
+      <a href="/book-club/" lang="en" hreflang="en">English</a>
+      <a href="https://instagram.com/tehran.english.discussion" class="ig" target="_blank" rel="noopener" aria-label="Instagram: @tehran.english.discussion"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
       <a href="/fa/#join" class="pill">عضویت</a>
     </nav>
   </div>

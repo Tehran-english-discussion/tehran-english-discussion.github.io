@@ -2,7 +2,8 @@
 @font-face{font-family:Instrument;src:url(/fonts/instrument-sans-normal-latin-f587e727.woff2)}
 @font-face{font-family:Vazir;src:url(/fonts/vazirmatn-normal-arabic-f0d5b444.woff2)}
 *{box-sizing:border-box}
-body{margin:0 auto;width:min(92%,980px);background:#faf1df;color:#31281f;font:17px/1.5 Instrument,sans-serif}
+main,footer{margin:0 auto;width:min(92%,980px)}
+body{margin:0;background:#faf1df;color:#31281f;font:17px/1.5 Instrument,sans-serif}
 .yalda{--ink:#832535;--accent:#f8bc74}
 .christmas{--ink:#124c41;--accent:#ffcf77}
 .online{--ink:#25315a;--accent:#ffcf77}
