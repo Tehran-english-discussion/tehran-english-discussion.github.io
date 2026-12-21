@@ -25,13 +25,59 @@
 <meta name="twitter:image" content="https://tehran-english-discussion.github.io/online/session-9/og.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","@id":"https://tehran-english-discussion.github.io/online/session-9/#event","name":"Where Does Logic Work, and Where Does It Fail?","description":"Where Does Logic Work, and Where Does It Fail? Join Negar for an English discussion on Google Meet, Monday 21 December (30 Azar), 8–9:30 p.m. Tehran time.","startDate":"2026-12-21T20:00:00+03:30","endDate":"2026-12-21T21:30:00+03:30","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"VirtualLocation","url":"https://tehran-english-discussion.github.io/online/"},"organizer":{"@type":"Organization","name":"Tehran English Discussion","url":"https://tehran-english-discussion.github.io/"},"inLanguage":"en","isAccessibleForFree":true,"url":"https://tehran-english-discussion.github.io/online/session-9/","image":["https://tehran-english-discussion.github.io/online/session-9/og.jpg"],"superEvent":{"@id":"https://tehran-english-discussion.github.io/online/#mondays"},"offers":{"@type":"Offer","price":0,"priceCurrency":"IRR","availability":"https://schema.org/InStock","url":"https://tehran-english-discussion.github.io/online/","validFrom":"2026-11-01T00:00:00+03:30"},"performer":{"@type":"Person","name":"Negar"}}</script>
 <style>
-h1{font-size:clamp(34px,5.6vw,60px);text-wrap:balance}
-ol{padding-left:1.6em;margin:16px 0 0}
-li{padding-left:.4em;max-width:68ch}
-li+li{margin-top:14px}
-li::marker{font:700 1.15em Fraunces,serif;color:var(--ink)}
+main{margin-top:clamp(20px,4vw,40px)}
+main header{padding:0;overflow:hidden;background:linear-gradient(115deg,#18254c,#253567)}
+main header div{padding:4% 2% 4% 5%}
+main header img{width:42%;height:auto;flex:none;mask-image:linear-gradient(to right,transparent,#000 14%)}
+h1{font-size:clamp(34px,5.3vw,58px);text-wrap:balance}
 article p{max-width:70ch}
 article p+p{margin-top:12px}
+@font-face{font-family:Caveat;font-weight:500 700;font-display:swap;src:url(/fonts/caveat-normal-latin-706a1c41.woff2)}
+.letter{padding:clamp(18px,4vw,36px);background:#f9eed9;border-top:5px solid var(--accent);border-radius:18px;margin-bottom:26px}
+.letter h2{color:var(--ink);font-size:clamp(26px,4vw,36px);margin-bottom:20px;text-wrap:balance}
+.letter em,.letter .hi,.letter .sign{color:#922b36}
+.letter .hi,.letter .sign{font:650 31px/1 Caveat,cursive}
+.letter .sign{margin-top:22px;display:flex;align-items:center;gap:16px}
+.letter .sign img{width:clamp(72px,10vw,94px);height:auto;border-radius:50%;border:3px solid #fffaf0;box-shadow:0 0 0 2px #d7ad60}
+.letter small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#685442}
+.prompt-title{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.prompt-title h2{margin:0;font:650 24px Fraunces,serif;color:var(--ink)}
+#roll{border:0;cursor:pointer;font:650 16px Instrument,sans-serif;background:var(--ink);color:#fffaf0;border-radius:30px;padding:10px 18px}
+#roll:hover{background:#922b36}
+.prompts ol{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.prompts li{padding:20px;background:#f8efdc;border-radius:16px;font-size:18px;scroll-margin:20px}
+.prompts li::before{display:block;content:attr(data-die);font:36px/1 serif;color:#962e39;margin-bottom:10px}
+.prompts li.picked{background:#ffedbb;outline:2px solid #962e39}
+@media(max-width:700px){
+ main header{flex-direction:column;text-align:center}
+ main header div{padding:26px 5% 0}
+ main header img{width:min(85%,310px);mask-image:linear-gradient(to right,transparent,#000 10% 90%,transparent),linear-gradient(transparent,#000 8%);mask-composite:intersect}
+ .prompts ol{grid-template-columns:1fr}
+}
+summary{cursor:pointer;color:#922b36;font-weight:650;padding:8px 0}
+summary:hover{text-decoration:underline}
+.prompts details{font-size:16px;margin-top:8px}
+.prompts details p{padding-left:12px;border-left:3px solid #d59b48}
+.history h2{color:var(--ink)}
+.history section{background:none;border:0;padding:0 0 24px 24px;border-left:2px solid #d7bc86;border-radius:0;position:relative;margin-left:9px}
+.history section:first-of-type{margin-top:24px}
+.history section:last-child{padding-bottom:0}
+.history section::before{content:"✦";position:absolute;left:-11px;top:-4px;line-height:1;background:#fffaf0;color:#a52d38;font-size:22px}
+.history h3{margin:4px 0 8px;font:650 23px/1.2 Fraunces,serif}
+.history a{font-size:14px;color:#922b36;text-underline-offset:3px}
+.history small{color:#922b36;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.2;margin:0}
+.history p+p{color:var(--ink);font-weight:600;margin:8px 0}
+.puzzle{background:var(--ink);color:#fffaf0;border:0;border-radius:18px;padding:clamp(18px,4vw,36px);margin-bottom:24px}
+.puzzle summary,.puzzle h2{color:var(--accent)}
+.puzzle summary{margin-top:10px}
+.phrase-bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px 28px;margin-top:20px}
+.phrase-bank div{border-top:2px solid #d7bc86;padding:16px 0 6px}
+.phrase-bank h3{margin:0 0 14px;color:var(--ink);font:650 21px/1.15 Fraunces,serif}
+.phrase-bank strong{color:#922b36}
+#reason-and-emotion h2{font-size:clamp(28px,4vw,38px);text-wrap:balance}
+#reason-and-emotion aside{background:#f8efdc;border-radius:16px;padding:clamp(16px,3vw,26px)}
+#reason-and-emotion aside h3{color:#922b36}
+#reason-and-emotion details{margin-top:8px}
 </style>
 <link rel="stylesheet" href="/club-header.css">
 <script defer src="/club-header.js"></script>
@@ -63,40 +109,181 @@ article p+p{margin-top:12px}
     <h1>Where Does Logic Work, and Where Does It Fail?</h1>
     <p>Moderated by Negar</p>
   </div>
-  <svg aria-hidden="true" viewBox="0 0 240 230">
-    <path fill="var(--accent)" d="m38 42 4 14 14 4-14 4-4 14-4-14-14-4 14-4Zm158-25 4 13 13 4-13 4-4 13-4-13-13-4 13-4Zm14 57 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
-    <path fill="#ffcf77" d="M148 19A48 48 0 1 0 188 85Q122 96 148 19"/>
-<path fill="#efa284" d="M30 114h136v34a68 68 0 0 1-136 0Z"/>
-<path fill="none" stroke="#efa284" stroke-width="13" d="M165 126C225 108 216 185 157 174"/>
-<ellipse cx="98" cy="115" rx="68" ry="15" fill="#fff2d6"/><ellipse cx="98" cy="118" rx="57" ry="10" fill="#633e35"/>
-<path stroke="#fff2d6" fill="none" stroke-width="5" stroke-linecap="round" d="M65 87q13-14 0-27t0-27"/>
-  </svg>
+  <img src="yalda.webp" width="1254" height="1254" alt="Golden scales balance a watermelon slice and a pomegranate under a crescent moon.">
 </header>
 <section aria-label="Session details">
   <dl>
     <div><dt>Date</dt><dd>Monday, 21 December<small>30 Azar 1405 · 2026</small></dd></div>
     <div><dt>Tehran time</dt><dd>8–9:30 p.m.<small>90 minutes · Free for members</small></dd></div>
   </dl>
-  <article>
-    <h2>Which job would you take?</h2>
-    <p>One job pays more and cuts your commute in half. The other pays enough and gives you a chance to work with someone you’ve wanted to learn from for years. What would you need to know before you could call either choice the logical one?</p>
+  <article class="letter" aria-labelledby="moderator-note">
+    <h2 id="moderator-note">A note from <em>the moderator</em></h2>
+    <p class="hi">Hi everyone!</p>
+    <p>Most importantly, I wish you all a happy Yalda tonight! 🍉🍎</p>
+    <p>Here’s the list of questions. Sorry for the delay! As always, the order might change depending on how the conversation goes.</p>
+    <p class="sign"><img src="negar.jpg" width="640" height="640" alt=""><span>Negar<small>Moderator</small></span></p>
   </article>
-  <article>
-    <h2>Questions to think about</h2>
-    <p>Pick one and bring a story to the call.</p>
-    <ol>
-      <li>When did writing down the facts change your mind about something you felt sure of?</li>
-      <li>A friend hasn’t replied in three days. What do you think happened? Which parts of your explanation are assumptions?</li>
-      <li>Think of a time you trusted your gut. Looking back, what clues might you have picked up without realizing it?</li>
-      <li>Two people agree on every fact and still choose differently. Can both decisions be logical? What would each person have to value?</li>
-      <li>When did you last make a decision first and come up with reasons afterward? How did you catch yourself doing it?</li>
+  <article class="prompts">
+    <div class="prompt-title">
+      <h2>Tonight’s questions</h2>
+      <button id="roll" type="button" hidden>Roll for a question</button>
+    </div>
+    <ol role="list">
+      <li data-die="⚀">Before we start, what does it mean to call something “logical”? Do we all mean the same thing when we use that word?
+        <details>
+          <summary>Phrases to try</summary>
+          <p>“When you say ‘logical,’ do you mean …?”</p>
+          <p>“I’d draw a distinction between … and …”</p>
+        </details>
+      </li>
+      <li data-die="⚁">In what area of life is relying on logic clearly less strategic and less efficient than taking another approach?
+        <details>
+          <summary>Phrases to try</summary>
+          <p>“On paper, it makes sense to …”</p>
+          <p>“In practice, though, …”</p>
+        </details>
+      </li>
+      <li data-die="⚂">If logic is a toolbox and none of its tools fit that situation, what would you reach for instead?
+        <details>
+          <summary>Phrases to try</summary>
+          <p>“My gut tells me …”</p>
+          <p>“I’d go with … because …”</p>
+        </details>
+      </li>
+      <li data-die="⚃">If you get the outcome you wanted, do you automatically consider the path you took logical? How do you evaluate your actions?
+        <details>
+          <summary>Phrases to try</summary>
+          <p>“Knowing what I knew at the time, I …”</p>
+          <p>“It worked out, but that doesn’t mean …”</p>
+        </details>
+      </li>
+      <li data-die="⚄">When does logic become actively harmful? Can being right or rational make you a worse friend, partner, or person?
+        <details>
+          <summary>Phrases to try</summary>
+          <p>“I see your point, but I think they needed …”</p>
+          <p>“Would you like advice, or do you just want me to listen?”</p>
+        </details>
+      </li>
+      <li data-die="⚅">Imagine living the rest of your life with pure logic and no gut instinct, or pure instinct and no logic. Which would mess up your life faster?
+        <details>
+          <summary>Phrases to try</summary>
+          <p>“If I had to choose, I’d lean toward …”</p>
+          <p>“The first thing to fall apart would be …”</p>
+        </details>
+      </li>
     </ol>
   </article>
-  <article>
+  <article class="history" id="reason-and-emotion">
+    <h2>Are we logical or emotional creatures?</h2>
+    <p><strong>Both.</strong> Imagine your friend cancels dinner for the third time. You feel hurt because the friendship matters to you. You also start wondering whether they still want to see you. The hurt is real. Does it prove your friend has lost interest?</p>
+    <section>
+      <small>4th century BCE · Plato</small>
+      <h3>Why do I want two things at once?</h3>
+      <p>In <em>The Republic</em>, Plato describes a thirsty person who wants to drink but has a reason to hold back. He thought different parts of us could pull in different directions, and that reason should guide our choices.</p>
+      <p>You type “Don’t bother making plans with me again.” Your thumb hovers over Send. What’s holding you back?</p>
+      <a href="https://plato.stanford.edu/entries/ancient-soul/">Stanford Encyclopedia of Philosophy · Ancient Theories of Soul</a>
+    </section>
+    <section>
+      <small>From the 3rd century BCE · The Stoics</small>
+      <h3>What if a thought is part of the feeling?</h3>
+      <p>The Stoics challenged Plato’s picture of a divided mind. They argued that anger can involve a judgment, such as believing that someone has wronged you and deserves payback.</p>
+      <p>Then you find out your friend spent the evening at the hospital with their dad. Dinner is still off. What happens to your anger?</p>
+      <a href="https://plato.stanford.edu/entries/stoicism/">Stanford Encyclopedia of Philosophy · Stoicism</a>
+    </section>
+    <section>
+      <small>18th century · David Hume</small>
+      <h3>Can logic give you a reason to care?</h3>
+      <p>Hume argued that reasoning alone can’t motivate us to act. It can help us work out how to get something we want. A feeling or desire gives us a goal in the first place.</p>
+      <p>You know which bus goes to the hospital. What gets you on it?</p>
+      <a href="https://plato.stanford.edu/entries/hume/">Stanford Encyclopedia of Philosophy · David Hume</a>
+    </section>
+    <section>
+      <small>2001 · Psychology experiments</small>
+      <h3>Does every bad mood affect us the same way?</h3>
+      <p>Psychologists Jennifer Lerner and Dacher Keltner studied how people judged risk. On average, fearful participants saw more danger and preferred safer choices. Angry participants saw less danger and took more chances.</p>
+      <p>Go back to that unsent message. How risky does sending it feel when you’re furious? How about when you’re afraid of losing a friend?</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/11474720/">Lerner and Keltner · Fear, Anger, and Risk</a>
+    </section>
+    <aside>
+      <h3>What would you send?</h3>
+      <p>Try writing a reply before you know why your friend cancelled. Say how you feel, stick to what you know and leave room for their side of the story.</p>
+      <details>
+        <summary>One possible reply</summary>
+        <p>“I miss you. I felt disappointed when we had to cancel again. Is everything okay?”</p>
+      </details>
+    </aside>
+  </article>
+  <article id="useful-english">
     <h2>Useful English</h2>
-    <p><strong>To weigh up</strong> means to compare the pros and cons. “I’m weighing up the shorter commute against the chance to learn.”</p>
-    <p><strong>To jump to conclusions</strong> means to decide too quickly. “I jumped to conclusions when I assumed she was angry.”</p>
-    <p><strong>To rationalize</strong> means to give a choice a reasonable-sounding explanation that hides your real motive. “I rationalized buying the camera by calling it an investment.”</p>
+    <p>Pick a phrase in bold and finish it with a story of your own.</p>
+    <div class="phrase-bank">
+      <div>
+        <h3>Clarify what someone means</h3>
+        <p>“<strong>Are we talking about</strong> making a sound decision or getting a good result?”</p>
+        <p>“<strong>What counts as</strong> good evidence for you?”</p>
+        <p>“<strong>Let me see if I’ve got this right.</strong> You’d make the same choice even if it ended badly?”</p>
+      </div>
+      <div>
+        <h3>Question an assumption</h3>
+        <p>“<strong>That only follows if</strong> we assume everyone wants a promotion.”</p>
+        <p>“<strong>Could there be another explanation?</strong> Maybe she thought the call was tomorrow.”</p>
+        <p>“<strong>I might be jumping to conclusions,</strong> but his reply sounded annoyed.”</p>
+      </div>
+      <div>
+        <h3>Describe a gut feeling</h3>
+        <p>“<strong>I couldn’t put my finger on it,</strong> but something about the offer felt off.”</p>
+        <p>“<strong>Something told me to</strong> stay a little longer. That’s when he opened up.”</p>
+        <p>“<strong>I had a hunch that</strong> she wanted company, so I called.”</p>
+      </div>
+      <div>
+        <h3>Look back on a decision</h3>
+        <p>“<strong>In hindsight,</strong> I gave too much weight to the salary.”</p>
+        <p>“<strong>We got lucky.</strong> I wouldn’t take that risk again.”</p>
+        <p>“<strong>I was trying to rationalize</strong> buying a new phone. My old one worked fine.”</p>
+      </div>
+      <div>
+        <h3>Disagree without dismissing someone</h3>
+        <p>“<strong>I’m with you up to a point.</strong> I’d have waited until she asked for advice.”</p>
+        <p>“<strong>Can I push back a little?</strong> He’d already apologized twice.”</p>
+        <p>“<strong>How would that sound to</strong> someone who’d just lost their job?”</p>
+      </div>
+      <div>
+        <h3>Weigh up two extremes</h3>
+        <p>“<strong>I’m torn between</strong> trusting my instincts and checking every detail.”</p>
+        <p>“<strong>When I weigh up</strong> the risks, I worry more about acting too quickly.”</p>
+        <p>“<strong>I’d sooner</strong> miss a chance <strong>than</strong> make a promise I can’t keep.”</p>
+      </div>
+    </div>
+  </article>
+  <article class="puzzle">
+    <h2>Who took the last slice?</h2>
+    <p>Someone ate the last slice of watermelon. Exactly one of these three friends did it, and exactly one of them is telling the truth.</p>
+    <p><strong>Mina</strong> says, “Reza ate it.”<br>
+    <strong>Reza</strong> says, “Sara ate it.”<br>
+    <strong>Sara</strong> says, “I didn’t eat it.”</p>
+    <p>Give everyone ten seconds to type a name in the chat. Hit send together.</p>
+    <details>
+      <summary>Is there only one answer?</summary>
+      <p><strong>It could be Mina or Sara.</strong> Reza and Sara contradict each other, so exactly one of them is telling the truth. Mina must be lying, which rules out Reza.</p>
+      <p>If Mina ate it, Sara is telling the truth. If Sara ate it, Reza is telling the truth. What extra clue would settle it?</p>
+    </details>
+  </article>
+  <article class="history">
+    <h2>Two stories for the Yalda table</h2>
+    <section>
+      <small>4th century BCE · Greece</small>
+      <h3>Aristotle and the fruit bowl</h3>
+      <p>Aristotle studied how a conclusion can follow from two statements. Try a Yalda version of one of his patterns. Every fruit in this bowl is red. Every apple on the table is in this bowl. So every apple on the table is red.</p>
+      <p>Someone spots a green apple on the table. Which part of the argument would you question first?</p>
+      <a href="https://plato.stanford.edu/entries/aristotle-logic/">Stanford Encyclopedia of Philosophy · Aristotle’s Logic</a>
+    </section>
+    <section>
+      <small>2022 · Iran and Afghanistan</small>
+      <h3>A night for telling stories</h3>
+      <p>In 2022, UNESCO added Yaldā/Chella to its list of intangible cultural heritage following a joint nomination by Iran and Afghanistan. The traditions it records include telling stories, reciting poetry and playing games.</p>
+      <p>Has a poem or a family story ever changed your mind about something that an argument couldn’t?</p>
+      <a href="https://ich.unesco.org/en/RL/yalda-chella-01877">UNESCO · Yaldā/Chella</a>
+    </section>
   </article>
   <article>
     <h2>Join us on Google Meet</h2>
@@ -110,5 +297,19 @@ article p+p{margin-top:12px}
 </section>
 </main>
 <footer><a href="/sessions/">Session archive</a><a href="/online/">More Monday calls →</a></footer>
+<script>
+  const roll = document.getElementById('roll');
+  const questions = [...document.querySelectorAll('.prompts li')];
+  roll.hidden = false;
+  roll.addEventListener('click', () => {
+    const choices = questions.filter(item => !item.classList.contains('picked'));
+    const pick = choices[Math.floor(Math.random() * choices.length)];
+    questions.forEach(item => item.classList.toggle('picked', item === pick));
+    roll.textContent = 'Question ' + (questions.indexOf(pick) + 1) + ' · Roll again';
+    pick.tabIndex = -1;
+    pick.focus({preventScroll:true});
+    pick.scrollIntoView({block:'nearest'});
+  });
+</script>
 </body>
 </html>
