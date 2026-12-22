@@ -1,0 +1,75 @@
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-normal-latin-48a70ea0.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-italic-latin-d1770f0e.woff2);font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:Caveat;src:url(/fonts/caveat-normal-latin-706a1c41.woff2);font-display:swap}
+:root{--ink:#122c52;--blue:#184eb9;--paper:#fffaf0;--line:#dbd7c8}
+body{margin:0;color:var(--ink);background:var(--paper);font:500 1rem/1.5 "Club UI",sans-serif}
+#club-header{--plaster:var(--paper);--wall:var(--blue);--wall-deep:var(--ink);--line:#dbd7c8;color:var(--ink)}
+.bound{width:min(88%,1160px);margin:auto}
+a{color:inherit;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:45% 55%;align-items:center;padding:clamp(38px,4vw,70px) 0}
+.hero img{width:105%;height:auto;mix-blend-mode:multiply}
+.label,#prompts{font:700 .83rem "Club UI",sans-serif;letter-spacing:.17em;text-transform:uppercase}
+.label,.actions,.controls:not([hidden]),footer{display:flex;align-items:center;gap:12px}
+.label{color:var(--blue)}
+h1,h2,ol{font-family:Fraunces,Georgia,serif}
+h1{font-size:clamp(70px,9vw,120px);line-height:.91;letter-spacing:-.045em;word-spacing:.06em;margin:.19em 0 .39em;font-weight:650}
+h1 i{font-weight:400;font-size:.86em}
+h1 span{position:relative;color:var(--blue)}
+h1 svg{position:absolute;width:103%;left:0;bottom:-.055em}
+.lead{font-size:clamp(21px,2vw,27px);line-height:1.32;max-width:17em;letter-spacing:-.025em;margin:0}
+.by{font-size:18px;margin:18px 0 34px}
+.actions{gap:26px;flex-wrap:wrap;font-weight:600}
+.actions a:hover,footer a:hover{color:var(--blue)}
+.button{display:inline-flex;align-items:center;gap:18px;color:white;background:var(--blue);text-decoration:none;padding:14px 23px;border-radius:32px}
+.button span{font-size:22px;line-height:1}
+.actions .button:hover{background:var(--ink);color:white}
+article{border-top:1px solid var(--line);display:grid;grid-template-columns:35% 60%;gap:5%;padding:76px 0}
+.letter{width:145px}
+h2{font-size:clamp(34px,4vw,54px);max-width:7em;font-weight:550;letter-spacing:-.05em;line-height:1.08;margin:16px 0}
+.message{font-size:clamp(18px,1.55vw,21px);line-height:1.65;font-weight:400}
+.message p:first-child,.signature{font:36px Caveat,cursive;margin:0;color:var(--blue)}
+#questions{text-align:center;background:var(--blue);color:var(--paper);padding:75px 0}
+#prompts{max-width:none;color:#ffda69;margin:0}
+ol{font-size:clamp(26px,3vw,40px);max-width:23em;line-height:1.24;letter-spacing:-.025em;list-style:none;padding:0;margin:1em auto;min-height:3.72em;display:grid;align-content:center;gap:1em}
+.controls{justify-content:center;font-variant-numeric:tabular-nums}
+.controls span{min-width:60px}
+button{color:inherit;border:1px solid;border-radius:50%;background:none;font-size:26px;width:50px;height:50px;cursor:pointer}
+button:hover{color:var(--blue);background:var(--paper)}
+footer{justify-content:space-between;padding:32px 0}
+@media(max-width:1050px){
+  .actions{gap:16px;font-size:14px}
+  .button{padding:12px 16px;gap:10px}
+}
+@media(max-width:800px){
+  .hero,article{display:block}
+  .hero{text-align:center;padding:35px 0 18px}
+  .label,.actions{justify-content:center}
+  h1{font-size:min(19vw,100px)}
+  .lead{margin:auto}
+  .by{margin:12px 0 22px;font-size:16px}
+  .hero img{width:min(100%,500px);margin-top:20px}
+  article{padding:44px 0}
+  article>div:first-child{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+  .letter{width:88px}
+  h2{margin:0}
+  ol{min-height:6.2em}
+  footer{font-size:14px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.study{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 5vw;border-top:1px solid var(--line);padding:20px 0}
+.study a,.guide a,.guide strong{color:var(--blue)}
+.study a:hover,.guide a:hover{color:var(--ink)}
+.guide{padding:clamp(42px,5vw,76px) 0;border-top:1px solid var(--line);font-size:18px;font-weight:400;line-height:1.55}
+.guide h2{max-width:none;margin:0}
+.intro{max-width:62ch;font-size:clamp(19px,1.65vw,23px);margin:18px 0 36px}
+.timeline,dl{display:grid;grid-template-columns:repeat(3,1fr);gap:38px}
+.timeline h3{margin:0;color:var(--blue);font:550 38px Fraunces,serif}
+.timeline a{font-size:16px;font-weight:600}
+dl{grid-template-columns:1fr 1fr;margin:0}
+dl div{border-left:4px solid #ffbc16;padding-left:22px}
+dt{font:550 24px Fraunces,serif}
+dd{margin:10px 0 0}
+@media(max-width:900px){
+  .timeline,dl{grid-template-columns:1fr;gap:28px}
+  .study{font-size:14px;gap:12px 16px}
+}
