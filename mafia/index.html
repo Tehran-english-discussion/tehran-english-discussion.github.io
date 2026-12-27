@@ -2,7 +2,7 @@
 <html lang="en" data-time="night">
 <head>
 <!-- ga4 -->
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PB600RLTP8');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=G-PB600RLTP8';document.head.appendChild(s);},{timeout:3000});});addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="t.me/"]');if(a)gtag('event',/tehran_english_discussion/.test(a.href)?'open_telegram_channel':'join_telegram',{link_url:a.href,page_path:location.pathname});},true);</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PB600RLTP8');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=G-PB600RLTP8';document.head.appendChild(s);},{timeout:3000});});addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="t.me/"]');if(a)gtag('event','join_telegram',{link_url:a.href,page_path:location.pathname});},true);</script>
 <!-- /ga4 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -573,7 +573,7 @@ footer.site .logo { color: var(--fg); width: 64px; }
   <h2 id="tedjoin-h">Want a seat at <em>the table?</em></h2>
   <p>TED is a free English discussion club for fluent speakers: Fridays at a café in Tehran, Mondays online. To join, record a short voice message in English (your name, what you do, what you’re into) and send it on Telegram. We’ll listen, say hello and add you to the group.</p>
   <a class="go" href="https://t.me/pjsofts" target="_blank" rel="noopener">Send your voice intro <span>@pjsofts</span></a>
-  <div class="more"><a href="https://t.me/tehran_english_discussion" target="_blank" rel="noopener">Follow our Telegram channel</a> · <a href="/#join">How joining works</a></div>
+  <div class="more"><a href="/#join">How joining works</a></div>
 </aside></div>
 <!-- /join-card -->
 <footer class="site">
@@ -756,7 +756,7 @@ footer.site .logo { color: var(--fg); width: 64px; }
   const pad = n => String(n).padStart(2, "0");
   function tick() {
     const now = Date.now(), c = $("#clock");
-    if (now >= END) { c.outerHTML = `<p class="clock-note">This game night is over. The town survived (mostly). Watch the <a href="https://t.me/tehran_english_discussion" target="_blank" rel="noopener">Telegram channel</a> for the next one.</p>`; return; }
+    if (now >= END) { c.outerHTML = `<p class="clock-note">This game night is over. The town survived (mostly). Message <a href="https://t.me/pjsofts" target="_blank" rel="noopener">@pjsofts</a> about the next game.</p>`; return; }
     if (now >= START) { c.outerHTML = `<p class="clock-note"><b>The game is on right now.</b> Eyes closed, everyone.</p>`; return; }
     let t = Math.floor((START - now) / 1000);
     $("#cd-d").textContent = Math.floor(t / 86400); t %= 86400;
