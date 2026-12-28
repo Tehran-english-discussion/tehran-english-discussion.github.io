@@ -29,9 +29,9 @@ button,.actions a{cursor:pointer;gap:12px;padding:0 23px;height:54px;border:1.5p
 .discussion{display:grid;grid-template-columns:35% 55%;justify-content:space-between;padding:90px 0}
 h2{font-size:clamp(36px,4vw,56px);line-height:1.12;margin:14px 0}
 h3{margin:36px 0 0}
-ol{counter-reset:question;list-style:none;padding:0;margin:28px 0}
-li{counter-increment:question;display:flex;gap:20px;padding:18px 8px;border-top:1px solid #19181645}
-li::before{content:counter(question,decimal-leading-zero);font:22px Anton;color:#bc3014}
+ol{list-style:none;padding:0;margin:28px 0}
+li{display:flex;gap:20px;padding:18px 8px;border-top:1px solid #19181645}
+li .number{flex:0 0 1.2em;text-align:right;font:22px Anton;color:#bc3014}
 li strong{display:block;margin-bottom:3px}
 li.active{background:#ffcf61}
 footer{justify-content:space-between;padding:28px 0;border-top:1px solid;font-size:16px}
