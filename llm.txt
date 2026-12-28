@@ -1,0 +1,5 @@
+# Tehran English Discussion
+
+[Full site guide and session directory](https://tehran-english-discussion.github.io/llms.txt)
+
+[Dance with Yazdan](https://tehran-english-discussion.github.io/dance/)
