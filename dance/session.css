@@ -66,3 +66,7 @@ footer{justify-content:space-between;padding:28px 0;border-top:1px solid;font-si
 @media(max-width:370px){
   .actions a,#beat{font-size:13px;padding:0 9px;gap:5px}
 }
+.schedule{margin-top:22px;font-size:17px}
+.schedule time{font-weight:700}
+.host{margin:20px 0 24px}
+@media(max-width:760px){.schedule{margin-top:0;font-size:16px}}
